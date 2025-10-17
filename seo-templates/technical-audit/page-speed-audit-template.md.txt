@@ -1,0 +1,17 @@
+# Page Speed Audit Template
+
+
+## Core Web Vitals
+- LCP:
+- FID:
+- CLS:
+
+
+## Image Optimization
+- Large images found:
+- Suggestions:
+
+
+## Caching & CDN
+- Browser caching status:
+- CDN usage:

@@ -1,0 +1,16 @@
+# Crawl Audit Template
+
+
+## Robots.txt
+- Exists: ✅ / ❌
+- Blocked pages:
+
+
+## Sitemap.xml
+- Exists: ✅ / ❌
+- Valid URLs:
+
+
+## Broken Links
+- Total 404s:
+- Pages affected:

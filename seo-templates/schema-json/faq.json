@@ -1,0 +1,22 @@
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "What is technical SEO?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Technical SEO refers to optimizing website and server configurations to help search engines crawl and index your site more effectively."
+}
+},
+{
+"@type": "Question",
+"name": "How can I improve site speed?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Optimize images, leverage caching, and use a CDN to improve site speed."
+}
+}
+]
+}

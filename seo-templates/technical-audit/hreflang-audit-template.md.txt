@@ -1,0 +1,7 @@
+# Hreflang Audit Template
+
+
+## Hreflang Tags
+- Pages with correct hreflang:
+- Pages missing hreflang:
+- Conflicts detected:

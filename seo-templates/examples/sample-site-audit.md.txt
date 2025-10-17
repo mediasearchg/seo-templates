@@ -1,0 +1,9 @@
+# Sample Site Audit
+
+
+This is an example of using the templates from `technical-audit/` and schemas from `schema-json/`.
+
+
+- Page Speed Audit: `technical-audit/page-speed-audit-template.md`
+- Crawl Audit: `technical-audit/crawl-audit-template.md`
+- Hreflang Audit: `technical-audit/hreflang-audit-template.md`

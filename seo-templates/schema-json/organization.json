@@ -1,0 +1,12 @@
+{
+"@context": "https://schema.org",
+"@type": "Organization",
+"name": "Media Search Group",
+"url": "https://www.mediasearchgroup.com",
+"logo": "https://www.mediasearchgroup.com/logo.png",
+"sameAs": [
+"https://www.facebook.com/mediasearchgroup",
+"https://twitter.com/mediasearchgroup",
+"https://www.linkedin.com/company/mediasearchgroup"
+]
+}
